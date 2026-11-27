@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Donors – Basara Padmashali Satram</title>
+<meta name="description" content="Akhila Bharatha Bhaktha Markandeya Padmashaliya Nitya Anna Satram, Basara: 55 AC and Non-AC rooms, free meals and daily Anna Prasadam near Sri Gnana Saraswati temple. Ph 08752 293263.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Mukta:wght@400;600;700&family=Noto+Sans+Telugu:wght@500;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE devotional and warm, an occasion page for a community seva
+   IDEA a temple courtyard: banana-leaf green, brass-lamp gold, white walls
+   PICTURE dawn at Basara: Godavari ghats, the Saraswati temple on the hill, the satram in front
+   COLOUR white and pale green ground, deep temple green for actions and headings, soft gold highlights
+   TYPE Marcellus (temple inscription) + Mukta, Noto Sans Telugu for Telugu lines
+   LAYOUT laptop: title band then full-width scene, facts strip; phone: title, scene, buttons, stacked */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0e1a13);--ink:light-dark(#17261d,#eef6f0);--muted:light-dark(#556259,#b9cbbf);--silk:light-dark(#1f6b45,#6fcf97);--silk2:light-dark(#2e8a5c,#1f6b45);--zari:#c9a227;--zari2:light-dark(#f3f8f4,#17281e);--river:light-dark(#1f6b45,#6fcf97);--lotus:#db2777;--line:light-dark(#dfeae2,#28402f);--card:light-dark(#fff,#15241b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Mukta,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%}
+a{color:inherit}
+h1,h2,h3{font-family:Marcellus,Georgia,serif;font-weight:400;line-height:1.08;letter-spacing:-.01em;text-wrap:balance;margin:0}
+h2{font-size:clamp(30px,4vw,44px)}
+h3{font-size:22px}
+p{margin:0 0 12px}
+.te{font-family:"Noto Sans Telugu",Mukta,sans-serif}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding-block:clamp(40px,6vw,84px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.zari{height:12px;background:repeating-linear-gradient(90deg,var(--zari) 0 10px,#fff 10px 12px,var(--zari) 12px 22px,#1f6b45 22px 24px);border-block:2px solid #1f6b45}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 22px;border-radius:999px;font-weight:700;text-decoration:none;border:2px solid transparent;cursor:pointer;font-size:16px;font-family:inherit}
+.btn:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible,nav a:focus-visible{outline:3px solid var(--zari);outline-offset:2px}
+.gold{background:#1f6b45;color:#fff}
+.gold:hover{background:#154d31}
+.ghost{border-color:#1f6b45;color:#1f6b45;background:#fff}
+.ghost:hover{background:#eaf4ee}
+.solid{background:#1f6b45;color:#fff}
+.solid:hover{background:#154d31}
+/* header */
+header{position:sticky;top:0;z-index:20;background:var(--card);color:var(--ink);border-bottom:4px solid var(--zari);box-shadow:0 2px 10px rgba(0,0,0,.06)}
+.bar{display:flex;align-items:center;gap:16px;min-height:64px;padding:0 max(5vw,16px);max-width:1340px;margin:0 auto}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;margin-right:auto}
+.brand b{font-family:Marcellus,serif;font-weight:400;font-size:20px;line-height:1.1}
+.brand small{display:block;font-size:13px;color:var(--muted)}
+.brand b{color:var(--silk)}
+nav{display:flex;gap:4px;flex-wrap:wrap;align-items:center}
+nav a{text-decoration:none;padding:10px 12px;border-radius:8px;font-weight:600;font-size:15px}
+nav a:not(.btn):hover{background:var(--zari2);color:var(--silk)}
+nav .btn{min-height:42px;margin-left:6px}
+.menu{display:none;background:none;border:2px solid var(--line);color:var(--ink);border-radius:8px;width:46px;height:44px;font-size:20px;cursor:pointer}
+/* hero */
+.hero{background:linear-gradient(180deg,var(--zari2),var(--bg));color:var(--ink)}
+.hero h1{color:var(--silk)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:28px 48px;align-items:end;padding-top:clamp(28px,4vw,56px);padding-bottom:28px}
+.hero h1{font-size:clamp(38px,5.6vw,68px)}
+.hero .te{font-size:clamp(20px,2.4vw,26px);color:#8a6d12;margin:12px 0 0;font-weight:700}
+.hero p{font-size:18px;color:var(--muted);margin:0 0 20px;max-width:56ch}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.scene{position:relative;height:clamp(260px,38vw,440px);background:#f7c66b}
+.scene svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+/* facts */
+.facts{background:var(--zari2);border-bottom:1px solid var(--line)}
+.facts .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(10em,1fr));gap:4px}
+.fact{padding:20px 12px;text-align:center}
+.fact b{display:block;font-family:Marcellus,serif;font-weight:400;font-size:clamp(28px,3vw,36px);color:var(--silk);line-height:1.1;white-space:nowrap}
+:root[data-theme=dark] .fact b{color:var(--zari)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fact b{color:var(--zari)}}
+.fact span{font-size:14px;color:var(--muted)}
+.note{max-width:1240px;margin:0 auto;padding:10px max(5vw,16px) 0;font-size:13px;color:var(--muted)}
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.lead{font-size:19px}
+.kicker{color:var(--silk);font-weight:700;margin-bottom:8px}
+:root[data-theme=dark] .kicker{color:var(--zari)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .kicker{color:var(--zari)}}
+.seva{display:grid;gap:14px;margin:0;padding:0;list-style:none}
+.seva li{display:grid;grid-template-columns:52px minmax(0,1fr);gap:14px;padding:16px;border:1px solid var(--line);border-radius:14px;background:var(--card)}
+.seva svg{width:52px;height:52px}
+.seva h3{font-size:20px;margin-bottom:4px}
+.seva p{margin:0;color:var(--muted);font-size:16px}
+/* facilities */
+.fac{background:#1f6b45;color:#fff}
+.fac .head{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:end;margin-bottom:28px}
+.fac .head p{max-width:48ch;color:#dcefe2;margin:0}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.room{background:rgba(255,255,255,.08);border:1px solid rgba(201,162,39,.45);border-radius:16px;padding:22px}
+.room .n{font-family:Marcellus,serif;font-size:44px;color:var(--zari);line-height:1}
+.room h3{margin:8px 0 6px}
+.room p{color:#dcefe2;margin:0;font-size:16px}
+.amen{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px;padding:0;list-style:none}
+.amen li{border:1px solid rgba(255,255,255,.35);border-radius:999px;padding:6px 14px;font-size:15px}
+/* temple */
+.fest{display:grid;gap:0;border-top:2px solid var(--silk2)}
+.fest div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.fest b{font-family:Marcellus,serif;font-weight:400;font-size:20px;color:var(--silk)}
+:root[data-theme=dark] .fest b{color:var(--zari)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .fest b{color:var(--zari)}}
+.fest p{margin:0;color:var(--muted);font-size:16px}
+/* reach */
+.reach{background:var(--zari2)}
+.route{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:26px}
+.route article{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:22px}
+.route .km{font-family:Marcellus,serif;font-size:34px;color:var(--river);white-space:nowrap}
+.route p{margin:6px 0 0;color:var(--muted);font-size:16px}
+.line{display:flex;align-items:center;gap:0;margin-top:26px;overflow-x:auto;padding-bottom:6px}
+.stop{flex:none;text-align:center;font-size:14px;color:var(--muted);width:8.5em}
+.stop i{display:block;width:16px;height:16px;border-radius:50%;margin:0 auto 6px;background:var(--river);border:3px solid var(--card);box-shadow:0 0 0 2px var(--river)}
+.stop.end i{background:var(--zari);box-shadow:0 0 0 2px var(--silk2)}
+.stop b{display:block;color:var(--ink);font-size:15px}
+.seg{flex:1 0 40px;height:4px;background:var(--river);margin-top:-36px}
+/* book */
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(18px,3vw,28px)}
+label{display:grid;gap:6px;font-weight:600;font-size:15px}
+input,select,textarea{font:inherit;font-size:16px;min-height:48px;padding:10px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);width:100%}
+textarea{min-height:88px;resize:vertical}
+.full{grid-column:1/-1}
+.out{grid-column:1/-1;display:none;padding:14px;border-radius:12px;background:var(--zari2);border:1px solid var(--zari)}
+.out.show{display:block}
+.out pre{white-space:pre-wrap;font:15px/1.5 Mukta,sans-serif;margin:8px 0 12px}
+.err{color:#c0262d;font-size:14px;grid-column:1/-1;min-height:1em;margin:0}
+/* donate */
+.tiers{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:26px}
+.tier{border:1px solid var(--line);border-radius:16px;padding:20px;background:var(--card);display:flex;flex-direction:column;gap:6px}
+.tier .amt{font-family:Marcellus,serif;font-size:30px;color:var(--silk);white-space:nowrap}
+:root[data-theme=dark] .tier .amt{color:var(--zari)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]) .tier .amt{color:var(--zari)}}
+.tier p{margin:0;color:var(--muted);font-size:15px;flex:1}
+.tier.star{border:2px solid var(--zari);background:var(--zari2)}
+.bank{margin-top:22px;display:grid;grid-template-columns:repeat(auto-fit,minmax(14em,1fr));gap:14px}
+.bank div{padding:16px;border-left:4px solid var(--zari);background:var(--zari2);border-radius:0 12px 12px 0}
+.bank small{display:block;color:var(--muted);font-size:14px}
+/* contact */
+.cards{display:grid;gap:12px}
+.cc{display:flex;gap:14px;align-items:center;padding:16px;border:1px solid var(--line);border-radius:14px;text-decoration:none;background:var(--card)}
+.cc:hover{border-color:var(--zari)}
+.cc svg{flex:none;width:40px;height:40px}
+.cc small{display:block;color:var(--muted);font-size:14px}
+.cc b{font-size:18px;white-space:nowrap}
+.map{border-radius:16px;overflow:hidden;border:1px solid var(--line);background:var(--zari2);padding:22px}
+.map address{font-style:normal;font-size:18px;margin-bottom:12px}
+details{border-bottom:1px solid var(--line);padding:14px 0}
+summary{cursor:pointer;font-weight:700;font-size:17px;min-height:28px}
+details p{margin:10px 0 0;color:var(--muted)}
+footer{background:#123d29;color:#e6f2ea}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr) minmax(0,1fr);gap:28px}
+footer h3{color:var(--zari);font-size:20px;margin-bottom:8px}
+footer a{text-decoration:none;display:block;padding:3px 0}
+footer a:hover{color:var(--zari)}
+.credit{max-width:1240px;margin:28px auto 0;padding-top:16px;border-top:1px solid rgba(255,255,255,.15);font-size:14px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
+.htext{align-self:center}
+.deities{display:flex;gap:14px;justify-content:center;align-items:flex-end}
+.deities figure{margin:0;text-align:center;flex:1 1 0;max-width:220px}
+.deities img{width:100%;height:clamp(160px,22vw,260px);object-fit:contain;filter:drop-shadow(0 8px 14px rgba(0,0,0,.18))}
+.deities figcaption{font-size:14px;font-weight:600;color:var(--silk)}
+.hero h1{font-size:clamp(30px,4.2vw,52px)}
+.scene{background:#ddd}
+.scene img{width:100%;height:100%;object-fit:cover;object-position:center 60%;display:block}
+.photo{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line)}
+.photo img{display:block;width:100%;height:340px;object-fit:cover}
+.photo figcaption,.gal figcaption{font-size:14px;color:var(--muted);padding:8px 12px}
+.shloka{margin-top:16px;padding:16px 18px;border-left:4px solid var(--zari);background:var(--zari2);border-radius:0 12px 12px 0;font-size:17px;line-height:1.8}
+.shloka p{margin:0}
+.room img{width:100%;height:170px;object-fit:cover;border-radius:10px;margin-bottom:12px;display:block}
+.room .n{font-size:34px}
+.leaders{display:grid;grid-template-columns:repeat(2,minmax(0,240px));gap:20px;justify-content:center;margin:28px 0 24px}
+.people{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.person{margin:0;background:var(--card);border:1px solid var(--line);border-radius:14px;overflow:hidden;text-align:center}
+.person img{width:100%;aspect-ratio:5/6;object-fit:cover;object-position:top;display:block;background:var(--zari2)}
+.person figcaption{padding:10px 8px 14px;display:grid;gap:2px}
+.person b{font-size:16px;line-height:1.25}
+.person .te{font-size:14px;color:var(--muted)}
+.person small{font-size:14px;color:var(--silk);font-weight:700}
+.leaders .person{border:2px solid var(--zari)}
+.leaders .person b{font-size:18px}
+.invitee{margin:22px auto 0;text-align:center;padding:12px 16px;border-radius:999px;background:var(--card);border:1px solid var(--zari);max-width:640px}
+.perk{margin-top:16px;padding:14px 18px;background:var(--card);border:1px solid var(--line);border-radius:12px}
+.tier h3{font-size:19px}
+.tier .amt{font-size:28px}
+.num{font-variant-numeric:tabular-nums;letter-spacing:.02em}
+.copy{font:inherit;font-size:14px;margin-left:6px;padding:4px 10px;min-height:32px;border-radius:999px;border:1px solid var(--silk);background:none;color:var(--silk);cursor:pointer}
+.gal{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:24px}
+.gal figure{margin:0;border-radius:14px;overflow:hidden;background:var(--card);border:1px solid var(--line)}
+.gal .wide{grid-column:span 2}
+.gal img{display:block;width:100%;height:240px;object-fit:cover}
+@media(max-width:960px){.people{grid-template-columns:repeat(3,minmax(0,1fr))}.gal{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.people{grid-template-columns:repeat(2,minmax(0,1fr))}.leaders{grid-template-columns:repeat(2,minmax(0,1fr))}.gal{grid-template-columns:minmax(0,1fr)}.gal .wide{grid-column:auto}.deities img{height:150px}.photo img{height:240px}}
+.rules{margin:0;padding:0;list-style:none;counter-reset:r;display:grid;gap:10px}
+.rules li{counter-increment:r;position:relative;display:block;min-height:58px;padding:14px 16px 14px 62px;background:var(--card);border:1px solid var(--line);border-radius:12px;line-height:1.5}
+.rules li::before{content:counter(r);position:absolute;left:14px;top:12px;width:32px;height:32px;border-radius:50%;background:var(--silk);color:#fff;display:grid;place-items:center;font-weight:700;font-size:15px}
+.meal{margin-top:22px;padding:20px;border-radius:16px;background:var(--zari2);border:1px solid var(--zari)}
+.meal p{color:var(--muted);margin:6px 0 12px}
+.times{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.times div{background:var(--card);border-radius:12px;padding:12px 14px}
+.times span{display:block;color:var(--muted);font-size:14px}
+.times b{font-family:Marcellus,serif;font-weight:400;font-size:28px;color:var(--silk);white-space:nowrap}
+.pay{display:grid;grid-template-columns:240px minmax(0,1fr);gap:28px;margin-top:26px;align-items:start}
+.qr{background:#fff;border:2px solid var(--zari);border-radius:16px;padding:14px;text-align:center}
+.qr img{width:100%;display:block}
+.upi{margin-top:10px;width:100%}
+.upiid{font-size:17px}
+.pay .bank{margin-top:12px}
+.vh{margin:32px 0 14px}
+.vids{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.vids figure{margin:0;border-radius:14px;overflow:hidden;background:#000;border:1px solid var(--line)}
+.vids video{display:block;width:100%;aspect-ratio:16/9;background:#000}
+.vids figcaption{background:var(--card);color:var(--muted);font-size:14px;padding:8px 12px}
+@media(max-width:720px){.pay{grid-template-columns:minmax(0,1fr)}.qr{max-width:280px;margin:0 auto}.vids{grid-template-columns:minmax(0,1fr)}}
+@keyframes shimmer{0%,100%{transform:translateX(0)}50%{transform:translateX(-14px)}}
+.ripple{animation:shimmer 7s ease-in-out infinite}
+@media(prefers-reduced-motion:reduce){.ripple{animation:none}html{scroll-behavior:auto}}
+@media(max-width:960px){.tiers{grid-template-columns:repeat(2,minmax(0,1fr))}.grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:860px){.menu{display:block}nav{display:none;position:absolute;top:100%;left:0;right:0;background:var(--card);flex-direction:column;align-items:stretch;padding:8px 16px 16px;border-bottom:3px solid var(--zari)}nav.open{display:flex}nav .btn{margin:6px 0 0}.hero .top{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.two{grid-template-columns:minmax(0,1fr)}.route{grid-template-columns:minmax(0,1fr)}footer .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){form{grid-template-columns:minmax(0,1fr)}.tiers{grid-template-columns:minmax(0,1fr)}.fest div{grid-template-columns:minmax(0,1fr);gap:2px}.brand small{display:none}}
+</style>
+<style>
+.dhero{background:linear-gradient(180deg,var(--zari2),var(--bg))}
+.dhero h1{font-size:clamp(34px,4.6vw,54px);color:var(--silk)}
+.dhero .te{color:#8a6d12;font-weight:700;font-size:20px;margin-top:10px}
+.dhero p{color:var(--muted);max-width:62ch;margin-top:12px}
+.dsearch{margin-top:20px;max-width:520px}
+.cat{margin-top:34px}
+.cat h2{font-size:clamp(26px,3vw,34px)}
+.cat .te{color:var(--muted);font-size:16px;margin:4px 0 16px}
+.special{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.dcard{background:var(--card);border:2px solid var(--zari);border-radius:16px;padding:22px;display:flex;gap:16px;align-items:center}
+.dcard .ic{flex:none;width:56px;height:56px;border-radius:50%;background:var(--silk);display:grid;place-items:center}
+.dcard b{display:block;font-size:20px;line-height:1.25}
+.dcard span{color:var(--muted);font-size:15px}
+.dcard small{display:block;color:var(--silk);font-weight:700;font-size:14px;margin-top:2px}
+.soon{margin-top:34px;padding:18px 20px;border-radius:14px;background:var(--zari2);border:1px dashed var(--zari);color:var(--muted)}
+.empty{display:none;color:var(--muted);margin-top:16px}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="bar">
+    <a class="brand" href="index.html">
+      <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true"><circle cx="20" cy="20" r="19" fill="#c9a227"/><path d="M20 8c4 5 4 10 0 15-4-5-4-10 0-15z" fill="#1f6b45"/><path d="M8 18c6 0 10 3 12 8-6 0-10-3-12-8zM32 18c-6 0-10 3-12 8 6 0 10-3 12-8z" fill="#2e8a5c"/><path d="M10 29h20" stroke="#1f6b45" stroke-width="2.5" stroke-linecap="round"/></svg>
+      <span><b>Padmashaliya Nitya Anna Satram</b><small>Basara · Est. 2015</small></span>
+    </a>
+    <button class="menu" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="index.html#about">About</a>
+      <a href="index.html#facilities">Stay</a>
+      <a href="index.html#rules">Rules</a>
+      <a href="index.html#committee">Committee</a>
+      <a href="donors.html" aria-current="page">Donors</a>
+      <a href="index.html#gallery">Photos</a>
+      <a href="index.html#contact">Contact</a>
+      <a href="index.html#book" class="btn gold">Book a stay</a>
+    </nav>
+  </div>
+</header>
+
+<section class="band dhero">
+  <div class="wrap">
+    <h1>Our donors</h1>
+    <p class="te">దాతలు</p>
+    <p>The satram stands because of the generosity of Padmashali families across India and abroad. We thank every donor whose gift built the rooms, the facilities and the Nitya Anna Prasadam fund.</p>
+    <div class="dsearch"><label>Search donors<input id="q" type="search" placeholder="Type a name or town"></label></div>
+  </div>
+</section>
+<section class="band" style="padding-top:8px">
+  <div class="wrap">
+    <div class="cat">
+      <h2>Lift donors</h2>
+      <p class="te">లిఫ్ట్ దాతలు</p>
+      <div class="special" id="list"><div class="dcard" data-n="chippa prabhakar dallas, usa"><div class="ic"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="6" y="3" width="18" height="24" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M15 3v24" stroke="#fff" stroke-width="2"/><path d="M10 12l2-3 2 3zM16 18l2 3 2-3z" fill="#c9a227"/></svg></div><div><b>Sri Chippa Prabhakar</b><span>Dallas, USA</span><small>Lift donor</small></div></div><div class="dcard" data-n="uday kiran dasari dallas, usa"><div class="ic"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect x="6" y="3" width="18" height="24" rx="2" fill="none" stroke="#fff" stroke-width="2"/><path d="M15 3v24" stroke="#fff" stroke-width="2"/><path d="M10 12l2-3 2 3zM16 18l2 3 2-3z" fill="#c9a227"/></svg></div><div><b>Sri Uday Kiran Dasari</b><span>Dallas, USA</span><small>Lift donor</small></div></div></div>
+      <p class="empty" id="none">No donor matches that search.</p>
+    </div>
+    <div class="soon">The full list of room donors, Sthala Daatas and Poshakulu from the satram's donor plaques will be added here soon.</div>
+    <p style="margin-top:28px"><a class="btn solid" href="index.html#donate">Become a donor</a></p>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap">
+    <div>
+      <h3>Padmashaliya Nitya Anna Satram, Basara</h3>
+      <p class="te" style="color:var(--zari)">అఖిల భారత భక్త మార్కండేయ పద్మశాలీయుల నిత్య అన్న సత్రం – బాసర</p>
+      <p>Basara Punyakshetram, Nirmal District – 504 101</p>
+    </div>
+    <div>
+      <h3>Visit</h3>
+      <a href="index.html#facilities">Stay at the satram</a><a href="index.html#temple">About Basara</a><a href="index.html#gallery">Photos</a><a href="index.html#book">Request a room</a>
+    </div>
+    <div>
+      <h3>Contact</h3>
+      <a href="tel:+918752293263">08752 293263</a><a href="tel:+919493023679">94930 23679</a><a href="tel:+917981427670">79814 27670</a><a href="tel:+918121029159">81210 29159</a>
+    </div>
+  </div>
+  <div class="credit"><span>© <span id="yr">2026</span> Akhila Bharatha Bhaktha Markandeya Padmashaliya Nitya Anna Satram, Basara</span><span>Website designed by Uday Kiran Dasari</span></div>
+</footer>
+
+<script>
+{
+  const nav=document.getElementById('nav'),mb=document.getElementById('menuBtn');
+  mb.addEventListener('click',()=>{const o=nav.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+  document.getElementById('yr').textContent=new Date().getFullYear();
+  const q=document.getElementById('q'),cards=[...document.querySelectorAll('[data-n]')],none=document.getElementById('none');
+  q.addEventListener('input',()=>{const v=q.value.trim().toLowerCase();let c=0;for(const d of cards){const m=!v||d.dataset.n.includes(v);d.style.display=m?'':'none';c+=m}none.style.display=c?'none':'block'});
+}
+</script>
+</body>
+</html>
